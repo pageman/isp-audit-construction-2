@@ -63,7 +63,7 @@ sources:
   - title: "The construction-level propositions of this package (IspAudit3)"
     authors:
       - "Paul Pajo"
-    id: "https://github.com/pageman/isp-audit-construction-2"
+    id: "https://github.com/pageman/isp-audit-construction-2/tree/02dadef72745369c6c05e7d828db9e55e964c7a7/IspAudit3"
     type: "original-proof"
     relationship: "other"
     note: >-
