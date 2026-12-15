@@ -1,0 +1,52 @@
+isp-audit-construction-2 — consequences for an audited invariant-subspace construction
+==============================================================================
+
+This project is licensed under the Creative Commons Attribution-ShareAlike 4.0 International
+licence (CC BY-SA 4.0); the full legal code is in LICENSE, and the SPDX identifier is
+CC-BY-SA-4.0.
+
+What this repository contains
+----------------------------
+
+* IspAudit3/Challenge.lean — the eleven propositions, with the proofs replaced by sorry.
+* IspAudit3/Solution.lean  — the same eleven propositions, proved.
+* comparator.json          — the Comparator configuration Palomar judges against.
+* formalization.yaml       — the self-reporting metadata standard.
+* generate.py, props_c.py  — the script that emits both Lean files from one table of
+  propositions, so that their statements and docstrings are identical by construction.
+* extract_props.py         — the script that extracted that table from the two scratch files
+  in which the statements and proofs were first compiled.
+* check_package.py         — the static checker for this project's local invariants.
+* LICENSE, NOTICE          — the licence of this material and these credits.
+
+Third-party material
+---------------------
+
+* Mathlib (https://github.com/leanprover-community/mathlib4), Apache-2.0, is a dependency
+  pinned in lakefile.toml and lake-manifest.json. It is not redistributed here.
+* The Lean 4 toolchain (https://github.com/leanprover/lean4), Apache-2.0.
+
+The audited material (NOT included, NOT redistributed)
+-----------------------------------------------------
+
+* The audited paper: Mathur and Gupta, "A bounded operator on l2 without non-trivial closed
+  invariant subspaces", arXiv:2612.12033.
+* The audited Lean 4 artifact: anthropics/formal-math, directory isp-hilbert-spaces, at
+  commit 6bb031d7ecd6f25331359cd20e5d4333f389da9b, licensed Apache-2.0 by Anthropic, PBC.
+  This project contains no file of it, imports no file of it, and redistributes none of it.
+  It is the subject of the audit.
+
+AI systems
+----------
+
+The propositions, their transcription into this project, the proofs and the first drafts of the
+prose were produced with the assistance of the AI systems MiniMax (M3) and Google Gemini
+(Neon), under human supervision. The AI systems are not contributors and are not the author of
+the mathematics. The human author is responsible for every statement, proof and claim.
+
+The audit these propositions belong to is
+https://github.com/pageman/formalization-audit-isp, and the paper is
+https://doi.org/10.5281/zenodo.25213525.  This is the third package of that audit; the first,
+pageman/isp-audit-palomar, is at commit 96aacc76a6d683534762c29065c3b1885152d540, and the
+second, pageman/isp-audit-construction, is at commit 9488ea75bd112817be5f36e969bd4654bfa392b2.
+Neither is replaced nor retracted by this one.

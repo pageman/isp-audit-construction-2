@@ -1,0 +1,24 @@
+{
+  "challenge_module": "IspAudit3.Challenge",
+  "solution_module": "IspAudit3.Solution",
+  "theorem_names": [
+    "IspAudit3.compose_square_sum",
+    "IspAudit3.compose_square_sum_prod",
+    "IspAudit3.compose_fixed_point",
+    "IspAudit3.fibers_input_derived",
+    "IspAudit3.fibers_mean_sq_derived",
+    "IspAudit3.fibers_chebyshev_derived",
+    "IspAudit3.reach_bound_from_multipliers",
+    "IspAudit3.reach_failure_excluded",
+    "IspAudit3.limit_convergence_from_tower",
+    "IspAudit3.limit_contradiction_from_tower",
+    "IspAudit3.transfer_equality_under_actual_hypotheses"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
